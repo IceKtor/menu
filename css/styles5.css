@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css?family=Arimo');
+
+body {
+  background-image: url(https://avatars.mds.yandex.net/i?id=5aef6150a5ab8f3b556ceef0954e4c04_l-12421938-images-thumbs&n=13);
+}
+
+.top-menu {
+  position: relative;
+  background: rgba(34,34,34,.2);
+}
+.menu-main {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.menu-main:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+.left-item {float: left;}
+.right-item {float: right;}
+.navbar-logo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+}
+.menu-main a {
+  text-decoration: none;
+  display: block;
+  line-height: 80px;
+  padding: 0 20px;
+  font-size: 18px;
+  letter-spacing: 2px;
+  font-family: 'Arimo', sans-serif;
+  font-weight: bold;
+  color: white;
+  transition: .3s linear;
+}
+.menu-main a:hover {background: rgba(0,0,0,.3);}
+@media (max-width: 830px) {
+.menu-main {
+  padding-top: 90px;
+  text-align: center;
+}
+.navbar-logo {
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  transform: translateX(-50%);
+}
+.menu-main li {
+  float: none;
+  display: inline-block;
+}
+.menu-main a {
+  line-height: normal;
+  padding: 20px 15px;
+  font-size: 16px;
+}
+}
+@media (max-width: 630px) {
+.menu-main li {display: block;}
+}
+
+        .buttons-container {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            gap: 20px;
+            z-index: 1000;
+        }
+
+        .nav-button {
+            padding: 20px 40px;
+            font-size: 18px;
+            border: 2px solid #333;
+            background-color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-radius: 8px;
+            min-width: 120px;
+        }
+
+        .nav-button:hover {
+            background-color: #333;
+            color: white;
+        }
+
+        .nav-button:active {
+            transform: scale(0.95);
+        }
+
+                    .text {
+            position: fixed;
+            top: 40%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            gap: 20px;
+            z-index: 1000;
+            color: whitesmoke;
+            text-shadow: -3px -3px 0 #000,
+                          0px -3px 0 #000,
+                          3px -3px 0 #000,
+                          3px 0px 0 #000,
+                          3px 3px 0 #000,
+                          0px 3px 0 #000,
+                          -3px 3px 0 #000,
+                          -3px 0px 0 #000;
+        }
+
+                .center {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 1000;
+            color: white;
+            text-shadow: -3px -3px 0 #000,
+                          0px -3px 0 #000,
+                          3px -3px 0 #000,
+                          3px 0px 0 #000,
+                          3px 3px 0 #000,
+                          0px 3px 0 #000,
+                          -3px 3px 0 #000,
+                          -3px 0px 0 #000;
